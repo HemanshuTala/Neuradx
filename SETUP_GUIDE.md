@@ -36,7 +36,7 @@ pip install -r requirements.txt
 ### 5. Environment Configuration
 The `.env` file is already configured with MongoDB connection:
 ```env
-MONGODB_URL=mongodb+srv://hemanshutalaj_db_user:0l5Jd7FrQuNd7wOq@cluster0.w6mvswx.mongodb.net/?appName=Cluster0
+MONGODB_URL=mongodb+srv://
 DATABASE_NAME=neuradx_ai
 API_HOST=0.0.0.0
 API_PORT=8000
